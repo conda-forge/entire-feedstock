@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.14.0"
+  version: "0.14.2-nightly.202612150944.ce26f17de"
 
 package:
   name: entire
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/entireio/cli/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 7b6d1656d3fcbc9db27660653c5688e2ed51b76e0d7250270c6805deeb9c0a63
+  sha256: b32967c7d1ab236a0c428b7019ea29018b828b118d3e494e775e3afb0b1aa96b
   target_directory: src
 
 build:
